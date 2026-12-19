@@ -5,6 +5,5 @@
 - 🤖 現職: ロボティクス・シミュレーションエンジニア（都市インフラ領域）: Robotics & Simulation Engineer in Urban Infrastructure
 - 🏗️ 関心分野: 建築、ロボティクス、技術を利用したゲーム、ワークショップ: Architecture, Robotics, Design of Technology-Enabled Communities and Human Gathering Methods
 - 🎯 目標: 技術で理不尽な死を減らす: Eliminating unreasonable deaths through technology and design
-- 💻 言語: Python, C++, C#
-- 🛠️ ツール: ROS, Unity, Rhinoceros, Grasshopper, Genesis, isaac-gym
+- 🛠️ ツール: ROS2, Rhinoceros, Grasshopper, Genesis, isaac-gym, flutter
 - 🌎 WEBサイト: https://kmysqhrk.github.io/MyWebsite_kamiya/index.html
